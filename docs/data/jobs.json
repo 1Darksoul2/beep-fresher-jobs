@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-28T08:17:54+00:00",
- "count": 897,
+ "updated_at": "2026-11-29T07:52:19+00:00",
+ "count": 891,
  "roles": [
   "Software Engineering",
   "Data Science & Analytics",
@@ -45,12 +45,660 @@
   "Multiple"
  ],
  "by_source": {
-  "Unstop": 853,
+  "Unstop": 847,
   "Lever": 30,
   "Greenhouse": 13,
   "Ashby": 1
  },
  "jobs": [
+  {
+   "id": "unstop:1833748",
+   "title": "Academic Content Designer Internship",
+   "company": "FocusMath",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/academic-content-designer-internship-focusmath-1833748",
+   "posted_at": "2026-11-29 12:10:06 GMT+0530",
+   "location_raw": "Remote (work from home)",
+   "role": "Content & Writing",
+   "city": "Remote"
+  },
+  {
+   "id": "unstop:1833682",
+   "title": "Web Design UI/UX Developer Internship",
+   "company": "Voke - AI Powered Mock Interview Platform",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/web-design-uiux-developer-internship-voke-ai-powered-mock-interview-platform-1833682",
+   "posted_at": "2026-11-29 12:08:25 GMT+0530",
+   "location_raw": "Remote (work from home)",
+   "role": "Design (UI/UX/Graphic)",
+   "city": "Remote"
+  },
+  {
+   "id": "unstop:1833611",
+   "title": "Marketing & Growth Internship",
+   "company": "RawatLabs Tech Private Limited",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/marketing-growth-internship-rawatlabs-tech-private-limited-1833611",
+   "posted_at": "2026-11-29 11:34:45 GMT+0530",
+   "location_raw": "Remote (work from home)",
+   "role": "Marketing & Growth",
+   "city": "Remote"
+  },
+  {
+   "id": "unstop:1827590",
+   "title": "Sales & Business Development Internship - Remote",
+   "company": "Sequiant Private Limited",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/sales-business-development-internship-sequiant-private-limited-1827590",
+   "posted_at": "2026-11-29 10:28:19 GMT+0530",
+   "location_raw": "Gurgaon",
+   "role": "Sales & Business Development",
+   "city": "Delhi NCR"
+  },
+  {
+   "id": "unstop:1833182",
+   "title": "Marketing Internship",
+   "company": "Consivox Solutions Private Limited",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/marketing-internship-consivox-solutions-private-limited-1833182",
+   "posted_at": "2026-11-29 09:37:46 GMT+0530",
+   "location_raw": "Achalpur, West Delhi",
+   "role": "Marketing & Growth",
+   "city": "Delhi NCR"
+  },
+  {
+   "id": "unstop:1833180",
+   "title": "College Outreach Internship",
+   "company": "Consivox Solutions Private Limited",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/college-outreach-internship-consivox-solutions-private-limited-1833180",
+   "posted_at": "2026-11-29 09:35:55 GMT+0530",
+   "location_raw": "Achalpur, West Delhi",
+   "role": "Marketing & Growth",
+   "city": "Multiple"
+  },
+  {
+   "id": "unstop:1833050",
+   "title": "Campus Lead Internship",
+   "company": "rush crowd",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/campus-lead-internship-rush-crowd-1833050",
+   "posted_at": "2026-11-29 00:01:14 GMT+0530",
+   "location_raw": "Bangalore",
+   "role": "Marketing & Growth",
+   "city": "Bengaluru"
+  },
+  {
+   "id": "unstop:1833008",
+   "title": "Business Development & Client Outreach Internship (Phone Calling)",
+   "company": "zyrodev",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/business-development-client-outreach-internship-phone-calling-zyrodev-1833008",
+   "posted_at": "2026-11-28 23:39:25 GMT+0530",
+   "location_raw": "Remote (work from home)",
+   "role": "Sales & Business Development",
+   "city": "Remote"
+  },
+  {
+   "id": "unstop:1832550",
+   "title": "Marketing Internship",
+   "company": "Scrub.",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/marketing-internship-scrub-1832550",
+   "posted_at": "2026-11-28 23:19:24 GMT+0530",
+   "location_raw": "Remote (work from home)",
+   "role": "Marketing & Growth",
+   "city": "Remote"
+  },
+  {
+   "id": "unstop:1832841",
+   "title": "Social Media Marketing Internship",
+   "company": "Ad Diggers",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/social-media-marketing-internship-ad-diggers-1832841",
+   "posted_at": "2026-11-28 23:14:06 GMT+0530",
+   "location_raw": "Meerut",
+   "role": "Marketing & Growth",
+   "city": "Other India"
+  },
+  {
+   "id": "unstop:1832650",
+   "title": "Campus Ambassador Internship",
+   "company": "Regex Software Services",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/campus-ambassador-internship-regex-software-services-1832650",
+   "posted_at": "2026-11-28 23:09:54 GMT+0530",
+   "location_raw": "Remote (work from home)",
+   "role": "Sales & Business Development",
+   "city": "Remote"
+  },
+  {
+   "id": "unstop:1832651",
+   "title": "Junior Sales Internship",
+   "company": "Maa Mitahara pvt",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/junior-sales-internship-maa-mitahara-pvt-1832651",
+   "posted_at": "2026-11-28 22:59:19 GMT+0530",
+   "location_raw": "Gwalior, Jaipur",
+   "role": "Sales & Business Development",
+   "city": "Multiple"
+  },
+  {
+   "id": "unstop:1832684",
+   "title": "Corporate Sales Executive",
+   "company": "Trinity People & Culture Consulting Pvt Ltd",
+   "type": "Job",
+   "source": "Unstop",
+   "url": "https://unstop.com/jobs/corporate-sales-executive-trinity-people-culture-consulting-pvt-ltd-1832684",
+   "posted_at": "2026-11-28 22:56:28 GMT+0530",
+   "location_raw": "Andheri, Mumbai",
+   "role": "Sales & Business Development",
+   "city": "Mumbai"
+  },
+  {
+   "id": "unstop:1832719",
+   "title": "Full Stack Developer",
+   "company": "Bharat Academix",
+   "type": "Job",
+   "source": "Unstop",
+   "url": "https://unstop.com/jobs/full-stack-developer-bharat-academix-1832719",
+   "posted_at": "2026-11-28 22:54:11 GMT+0530",
+   "location_raw": "Delhi",
+   "role": "Software Engineering",
+   "city": "Delhi NCR"
+  },
+  {
+   "id": "unstop:1832720",
+   "title": "Interior Design Internship",
+   "company": "Zuhouz",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/interior-design-internship-zuhouz-1832720",
+   "posted_at": "2026-11-28 22:50:23 GMT+0530",
+   "location_raw": "Gurgaon",
+   "role": "Design (UI/UX/Graphic)",
+   "city": "Delhi NCR"
+  },
+  {
+   "id": "unstop:1832757",
+   "title": "Digital Marketing Internship",
+   "company": "Zuhouz",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/digital-marketing-internship-zuhouz-1832757",
+   "posted_at": "2026-11-28 22:49:19 GMT+0530",
+   "location_raw": "Gurgaon",
+   "role": "Marketing & Growth",
+   "city": "Delhi NCR"
+  },
+  {
+   "id": "unstop:1832413",
+   "title": "Solovo Campus Ambassador Internship",
+   "company": "Solovo",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/solovo-campus-ambassador-internship-solovo-1832413",
+   "posted_at": "2026-11-28 22:43:27 GMT+0530",
+   "location_raw": "Remote (work from home)",
+   "role": "Marketing & Growth",
+   "city": "Remote"
+  },
+  {
+   "id": "unstop:1832610",
+   "title": "Business Development & Sales Internship",
+   "company": "Rewyoo.com",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/business-development-sales-internship-rewyoocom-1832610",
+   "posted_at": "2026-11-28 22:24:32 GMT+0530",
+   "location_raw": "Remote (work from home)",
+   "role": "Sales & Business Development",
+   "city": "Remote"
+  },
+  {
+   "id": "unstop:1832566",
+   "title": "Accounts Executive",
+   "company": "BudgetCFS Terminals Pvt Ltd",
+   "type": "Job",
+   "source": "Unstop",
+   "url": "https://unstop.com/jobs/accounts-executive-budgetcfs-terminals-pvt-ltd-1832566",
+   "posted_at": "2026-11-28 22:19:58 GMT+0530",
+   "location_raw": "Navi Mumbai",
+   "role": "Finance & Accounting",
+   "city": "Mumbai"
+  },
+  {
+   "id": "unstop:1832356",
+   "title": "MEP Design Engineer",
+   "company": "Nivora Design and Build",
+   "type": "Job",
+   "source": "Unstop",
+   "url": "https://unstop.com/jobs/mep-design-engineer-nivora-design-and-build-1832356",
+   "posted_at": "2026-11-28 22:07:57 GMT+0530",
+   "location_raw": "Jaipur",
+   "role": "Core Engineering (Mech/Civil/Electrical)",
+   "city": "Jaipur"
+  },
+  {
+   "id": "unstop:1832337",
+   "title": "Delegate Student Representative Internship",
+   "company": "The Learning Stage",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/delegate-student-representative-internship-the-learning-stage-1832337",
+   "posted_at": "2026-11-28 21:25:14 GMT+0530",
+   "location_raw": "Remote (work from home)",
+   "role": "Sales & Business Development",
+   "city": "Remote"
+  },
+  {
+   "id": "unstop:1832320",
+   "title": "Sourcing Internship (Agency Research & Lead Generation)",
+   "company": "Curato",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/sourcing-internship-agency-research-lead-generation-curato-1832320",
+   "posted_at": "2026-11-28 21:23:31 GMT+0530",
+   "location_raw": "Remote (work from home)",
+   "role": "Data Science & Analytics",
+   "city": "Remote"
+  },
+  {
+   "id": "unstop:1832283",
+   "title": "Sales and Service Engineer Trainee",
+   "company": "Oblu Healthcare LLP",
+   "type": "Job",
+   "source": "Unstop",
+   "url": "https://unstop.com/jobs/sales-and-service-engineer-trainee-oblu-healthcare-llp-1832283",
+   "posted_at": "2026-11-28 21:20:23 GMT+0530",
+   "location_raw": "Hyderabad",
+   "role": "Core Engineering (Mech/Civil/Electrical)",
+   "city": "Hyderabad"
+  },
+  {
+   "id": "unstop:1832260",
+   "title": "Dot Net Internship",
+   "company": "Monteage IT Solutions Pvt Ltd",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/dot-net-internship-monteage-it-solutions-pvt-ltd-1832260",
+   "posted_at": "2026-11-28 21:15:52 GMT+0530",
+   "location_raw": "Ghaziabad",
+   "role": "Software Engineering",
+   "city": "Delhi NCR"
+  },
+  {
+   "id": "unstop:1832117",
+   "title": "Creator Internship",
+   "company": "Dots-In",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/creator-internship-dots-in-1832117",
+   "posted_at": "2026-11-28 21:01:25 GMT+0530",
+   "location_raw": "Remote (work from home)",
+   "role": "Marketing & Growth",
+   "city": "Remote"
+  },
+  {
+   "id": "unstop:1832106",
+   "title": "Marketing Internship",
+   "company": "Airkrit India Pvt. Ltd.",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/marketing-internship-airkrit-india-pvt-ltd-1832106",
+   "posted_at": "2026-11-28 20:57:37 GMT+0530",
+   "location_raw": "Remote (work from home)",
+   "role": "Marketing & Growth",
+   "city": "Remote"
+  },
+  {
+   "id": "unstop:1832028",
+   "title": "Customer Relationship Internship",
+   "company": "Winiyog Fintech Pvt Ltd",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/customer-relationship-internship-winiyog-fintech-pvt-ltd-1832028",
+   "posted_at": "2026-11-28 20:50:31 GMT+0530",
+   "location_raw": "Ahmedabad",
+   "role": "Sales & Business Development",
+   "city": "Ahmedabad"
+  },
+  {
+   "id": "unstop:1832366",
+   "title": "SEO Specialist Internship",
+   "company": "Ailernova",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/seo-ero-specialist-ailernova-1832366",
+   "posted_at": "2026-11-28 18:46:41 GMT+0530",
+   "location_raw": "Gandhinagar",
+   "role": "Marketing & Growth",
+   "city": "Other India"
+  },
+  {
+   "id": "unstop:1832068",
+   "title": "Copywriter Internship",
+   "company": "Ailernova",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/research-copywriter-ailernova-1832068",
+   "posted_at": "2026-11-28 18:44:13 GMT+0530",
+   "location_raw": "Gandhinagar",
+   "role": "Content & Writing",
+   "city": "Other India"
+  },
+  {
+   "id": "unstop:1832263",
+   "title": "Business Development Executive (BDE)",
+   "company": "KYNTOX BIOTECH INDIA PVT LTD",
+   "type": "Job",
+   "source": "Unstop",
+   "url": "https://unstop.com/jobs/business-development-executive-bde-kyntox-biotech-india-pvt-ltd-1832263",
+   "posted_at": "2026-11-28 18:40:05 GMT+0530",
+   "location_raw": "Bangalore Urban",
+   "role": "Sales & Business Development",
+   "city": "Bengaluru"
+  },
+  {
+   "id": "unstop:1832286",
+   "title": "Marketing Internship",
+   "company": "Immidit",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/on-ground-marketing-intern-immidit-1832286",
+   "posted_at": "2026-11-28 18:38:27 GMT+0530",
+   "location_raw": "Gurgaon",
+   "role": "Marketing & Growth",
+   "city": "Delhi NCR"
+  },
+  {
+   "id": "unstop:1832322",
+   "title": "Business Development Internship",
+   "company": "ElvoraGo Tech Solutions",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/business-development-associate-intern-elvorago-tech-solutions-1832322",
+   "posted_at": "2026-11-28 18:34:57 GMT+0530",
+   "location_raw": "Remote (work from home)",
+   "role": "Sales & Business Development",
+   "city": "Remote"
+  },
+  {
+   "id": "unstop:1832348",
+   "title": "Social Media Marketing Internship",
+   "company": "oho jobs",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/social-media-marketing-oho-jobs-1832348",
+   "posted_at": "2026-11-28 18:31:58 GMT+0530",
+   "location_raw": "Noida",
+   "role": "Marketing & Growth",
+   "city": "Delhi NCR"
+  },
+  {
+   "id": "unstop:1832411",
+   "title": "Data Automation Internship",
+   "company": "Springer Capital",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/data-automation-internship-remote-springer-capital-1832411",
+   "posted_at": "2026-11-28 18:29:19 GMT+0530",
+   "location_raw": "Remote (work from home)",
+   "role": "Data Science & Analytics",
+   "city": "Remote"
+  },
+  {
+   "id": "unstop:1832351",
+   "title": "Business Development Executive",
+   "company": "Hirevoo",
+   "type": "Job",
+   "source": "Unstop",
+   "url": "https://unstop.com/jobs/business-development-executive-hirevoo-1832351",
+   "posted_at": "2026-11-28 18:22:51 GMT+0530",
+   "location_raw": "Noida",
+   "role": "Sales & Business Development",
+   "city": "Delhi NCR"
+  },
+  {
+   "id": "unstop:1832124",
+   "title": "Graphic Designer Internship",
+   "company": "Brandfinity",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/graphic-designer-intern-brandfinity-1832124",
+   "posted_at": "2026-11-28 18:20:38 GMT+0530",
+   "location_raw": "Nagpur",
+   "role": "Design (UI/UX/Graphic)",
+   "city": "Nagpur"
+  },
+  {
+   "id": "unstop:1832287",
+   "title": "Sales Associate",
+   "company": "D Fairs Communications Pvt Ltd",
+   "type": "Job",
+   "source": "Unstop",
+   "url": "https://unstop.com/jobs/sales-associate-d-fairs-communications-pvt-ltd-1832287",
+   "posted_at": "2026-11-28 17:33:48 GMT+0530",
+   "location_raw": "Hyderabad",
+   "role": "Sales & Business Development",
+   "city": "Hyderabad"
+  },
+  {
+   "id": "unstop:1832306",
+   "title": "Digital Marketing Internship",
+   "company": "Prime Infotech",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/digital-marketing-internship-prime-infotech-1832306",
+   "posted_at": "2026-11-28 17:09:51 GMT+0530",
+   "location_raw": "Mumbai",
+   "role": "Marketing & Growth",
+   "city": "Mumbai"
+  },
+  {
+   "id": "unstop:1832216",
+   "title": "Business Development Executive Internship",
+   "company": "Prepyard Technologies",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/business-development-executive-internship-prepyard-technologies-1832216",
+   "posted_at": "2026-11-28 16:59:44 GMT+0530",
+   "location_raw": "Remote (work from home)",
+   "role": "Sales & Business Development",
+   "city": "Remote"
+  },
+  {
+   "id": "unstop:1832275",
+   "title": "Non IT Recruiter Internship",
+   "company": "TechPoppy Private Limited",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/non-it-recruiter-internship-techpoppy-private-limited-1832275",
+   "posted_at": "2026-11-28 16:56:03 GMT+0530",
+   "location_raw": "Greater Noida",
+   "role": "HR & Recruiting",
+   "city": "Delhi NCR"
+  },
+  {
+   "id": "unstop:1832258",
+   "title": "Business Development Executive Internship",
+   "company": "D Fairs Communications Pvt Ltd",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/business-development-executive-internship-d-fairs-communications-pvt-ltd-1832258",
+   "posted_at": "2026-11-28 16:50:22 GMT+0530",
+   "location_raw": "Serilingampalle",
+   "role": "Sales & Business Development",
+   "city": "Hyderabad"
+  },
+  {
+   "id": "unstop:1832180",
+   "title": "Business Development Executive",
+   "company": "Coils & Tranformer India Pvt Ltd",
+   "type": "Job",
+   "source": "Unstop",
+   "url": "https://unstop.com/jobs/business-development-executive-coils-tranformer-india-pvt-ltd-1832180",
+   "posted_at": "2026-11-28 16:45:07 GMT+0530",
+   "location_raw": "Delhi, New Delhi",
+   "role": "Sales & Business Development",
+   "city": "Delhi NCR"
+  },
+  {
+   "id": "unstop:1832066",
+   "title": "SMO Executive",
+   "company": "Smart SEO Tech",
+   "type": "Job",
+   "source": "Unstop",
+   "url": "https://unstop.com/jobs/smo-executive-smart-seo-tech-1832066",
+   "posted_at": "2026-11-28 16:40:38 GMT+0530",
+   "location_raw": "Jaipur",
+   "role": "Marketing & Growth",
+   "city": "Jaipur"
+  },
+  {
+   "id": "unstop:1832127",
+   "title": "Social Media Marketing Internship",
+   "company": "Brandfinity",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/social-media-marketing-internship-brandfinity-1832127",
+   "posted_at": "2026-11-28 16:33:40 GMT+0530",
+   "location_raw": "Nagpur",
+   "role": "Marketing & Growth",
+   "city": "Nagpur"
+  },
+  {
+   "id": "unstop:1832302",
+   "title": "Field Marketing Internship",
+   "company": "Ampex web",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/field-marketing-intern-sales-growth-bengaluru-ampex-web-1832302",
+   "posted_at": "2026-11-28 16:32:56 GMT+0530",
+   "location_raw": "Bangalore",
+   "role": "Sales & Business Development",
+   "city": "Bengaluru"
+  },
+  {
+   "id": "unstop:1832334",
+   "title": "SEO Digital Marketing Internship",
+   "company": "Vibgyor Solution",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/seo-digital-marketing-intern-vibgyor-solution-1832334",
+   "posted_at": "2026-11-28 16:30:49 GMT+0530",
+   "location_raw": "Remote (work from home)",
+   "role": "Marketing & Growth",
+   "city": "Remote"
+  },
+  {
+   "id": "unstop:1832340",
+   "title": "Sales & Academic Counselling Internship",
+   "company": "Eduliv",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/sales-academic-counselling-internship-duplicate-eduliv-1832340",
+   "posted_at": "2026-11-28 16:29:25 GMT+0530",
+   "location_raw": "Remote (work from home)",
+   "role": "Sales & Business Development",
+   "city": "Remote"
+  },
+  {
+   "id": "unstop:1832330",
+   "title": "Field Marketing Internship",
+   "company": "Tiso Studio",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/field-marketing-intern-tiso-studio-1832330",
+   "posted_at": "2026-11-28 16:27:33 GMT+0530",
+   "location_raw": "Hyderabad",
+   "role": "Marketing & Growth",
+   "city": "Hyderabad"
+  },
+  {
+   "id": "unstop:1832008",
+   "title": "Sales Management Internship",
+   "company": "Weskill Edutech Private Limited",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/sales-management-internship-weskill-edutech-private-limited-1832008",
+   "posted_at": "2026-11-28 16:26:42 GMT+0530",
+   "location_raw": "Remote (work from home)",
+   "role": "Sales & Business Development",
+   "city": "Remote"
+  },
+  {
+   "id": "unstop:1832132",
+   "title": "Sales Executive",
+   "company": "Aircon India Solutions",
+   "type": "Job",
+   "source": "Unstop",
+   "url": "https://unstop.com/jobs/sales-executive-aircon-india-solutions-1832132",
+   "posted_at": "2026-11-28 16:15:51 GMT+0530",
+   "location_raw": "Delhi",
+   "role": "Sales & Business Development",
+   "city": "Delhi NCR"
+  },
+  {
+   "id": "unstop:1832086",
+   "title": "Senior Business Development Executive",
+   "company": "CliniLaunch",
+   "type": "Job",
+   "source": "Unstop",
+   "url": "https://unstop.com/jobs/senior-business-development-executive-clinilaunch-1832086",
+   "posted_at": "2026-11-28 16:08:41 GMT+0530",
+   "location_raw": "Bangalore, Cochin, Hyderabad",
+   "role": "Sales & Business Development",
+   "city": "Multiple"
+  },
+  {
+   "id": "unstop:1832088",
+   "title": "Service Support Associate",
+   "company": "Hirevoo",
+   "type": "Job",
+   "source": "Unstop",
+   "url": "https://unstop.com/jobs/service-support-associate-hirevoo-1832088",
+   "posted_at": "2026-11-28 16:04:30 GMT+0530",
+   "location_raw": "Delhi, Noida",
+   "role": "Customer Support & Success",
+   "city": "Delhi NCR"
+  },
+  {
+   "id": "unstop:1832084",
+   "title": "Human Resources Internship",
+   "company": "Onyatrips Tech Private Limited",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/human-resources-internship-onyatrips-tech-private-limited-1832084",
+   "posted_at": "2026-11-28 16:00:54 GMT+0530",
+   "location_raw": "Remote (work from home)",
+   "role": "HR & Recruiting",
+   "city": "Remote"
+  },
+  {
+   "id": "unstop:1832125",
+   "title": "Software Engineer",
+   "company": "Ptoken Labs",
+   "type": "Job",
+   "source": "Unstop",
+   "url": "https://unstop.com/jobs/software-engineer-ptoken-labs-1832125",
+   "posted_at": "2026-11-28 15:57:22 GMT+0530",
+   "location_raw": "Bangalore",
+   "role": "Software Engineering",
+   "city": "Bengaluru"
+  },
   {
    "id": "unstop:1831938",
    "title": "Data Science Internship",
@@ -808,18 +1456,6 @@
    "city": "Remote"
   },
   {
-   "id": "unstop:1830654",
-   "title": "AI Engineer Internship",
-   "company": "Vitrina A.I.",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/ai-engineer-internship-vitrina-ai-1830654",
-   "posted_at": "2026-11-27 13:51:56 GMT+0530",
-   "location_raw": "Mumbai",
-   "role": "AI / Machine Learning",
-   "city": "Mumbai"
-  },
-  {
    "id": "unstop:1830583",
    "title": "Back Office Executive",
    "company": "Sunray International",
@@ -962,6 +1598,18 @@
    "location_raw": "Faridabad",
    "role": "Sales & Business Development",
    "city": "Delhi NCR"
+  },
+  {
+   "id": "unstop:1830450",
+   "title": "AI Product Engineer Trainee",
+   "company": "Valoria Tech",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/ai-product-engineer-trainee-valoria-tech-1830450",
+   "posted_at": "2026-11-27 12:19:01 GMT+0530",
+   "location_raw": "Remote (work from home)",
+   "role": "AI / Machine Learning",
+   "city": "Remote"
   },
   {
    "id": "unstop:1830374",
@@ -1504,6 +2152,18 @@
    "city": "Multiple"
   },
   {
+   "id": "unstop:1827812",
+   "title": "Campus Marketing Internship",
+   "company": "GroovyIntern",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/campus-marketing-internship-groovyintern-1827812",
+   "posted_at": "2026-11-26 20:09:45 GMT+0530",
+   "location_raw": "Remote (work from home)",
+   "role": "Marketing & Growth",
+   "city": "Remote"
+  },
+  {
    "id": "unstop:1829523",
    "title": "Sales Internship",
    "company": "Roots Realty Infra",
@@ -1586,6 +2246,18 @@
    "location_raw": "Mumbai",
    "role": "HR & Recruiting",
    "city": "Mumbai"
+  },
+  {
+   "id": "unstop:1829464",
+   "title": "AI & Digital Innovation Internship",
+   "company": "Ofpeople Foundation",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/ai-digital-innovation-internship-ofpeople-foundation-1829464",
+   "posted_at": "2026-11-26 19:18:07 GMT+0530",
+   "location_raw": "Remote (work from home)",
+   "role": "AI / Machine Learning",
+   "city": "Remote"
   },
   {
    "id": "unstop:1829422",
@@ -2440,18 +3112,6 @@
    "city": "Remote"
   },
   {
-   "id": "unstop:1828387",
-   "title": "Business Development Internship",
-   "company": "Solvrex Private Limited",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/business-development-internship-solvrex-private-limited-1828387",
-   "posted_at": "2026-11-25 23:33:38 GMT+0530",
-   "location_raw": "Remote (work from home)",
-   "role": "Sales & Business Development",
-   "city": "Remote"
-  },
-  {
    "id": "unstop:1828403",
    "title": "Graphic Designer and Video Editor",
    "company": "Manorama Web Solutions Pvt. Ltd",
@@ -2668,18 +3328,6 @@
    "city": "Remote"
   },
   {
-   "id": "unstop:1825139",
-   "title": "Bachelor's AI Internship",
-   "company": "Honeywell Technologies",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/bachelors-ai-internship-honeywell-technologies-1825139",
-   "posted_at": "2026-11-25 18:32:25 GMT+0530",
-   "location_raw": "Bangalore",
-   "role": "AI / Machine Learning",
-   "city": "Bengaluru"
-  },
-  {
    "id": "unstop:1828252",
    "title": "HR Internship",
    "company": "SIPL",
@@ -2690,18 +3338,6 @@
    "location_raw": "Gandhinagar",
    "role": "HR & Recruiting",
    "city": "Other India"
-  },
-  {
-   "id": "unstop:1823502",
-   "title": "Graduate Trainee Apprenticeship",
-   "company": "Volvo Group India",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/graduate-trainee-apprenticeship-volvo-group-india-1823502",
-   "posted_at": "2026-11-25 18:23:25 GMT+0530",
-   "location_raw": "Bangalore",
-   "role": "Core Engineering (Mech/Civil/Electrical)",
-   "city": "Bengaluru"
   },
   {
    "id": "unstop:1827956",
@@ -2824,21 +3460,9 @@
    "city": "Multiple"
   },
   {
-   "id": "unstop:1823507",
-   "title": "Pre-Sales Internship - Bangalore",
-   "company": "Teachmint",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/pre-sales-internship-bangalore-teachmint-1823507",
-   "posted_at": "2026-11-25 17:56:18 GMT+0530",
-   "location_raw": "Bangalore",
-   "role": "Sales & Business Development",
-   "city": "Bengaluru"
-  },
-  {
    "id": "unstop:1828159",
    "title": "Founder's Office Internship",
-   "company": "konu",
+   "company": "Konu",
    "type": "Internship",
    "source": "Unstop",
    "url": "https://unstop.com/internships/founders-office-internship-konu-1828159",
@@ -2846,18 +3470,6 @@
    "location_raw": "Hyderabad",
    "role": "Consulting & Strategy",
    "city": "Hyderabad"
-  },
-  {
-   "id": "unstop:1827964",
-   "title": "Social Media & Community Manager Internship",
-   "company": "Solovo",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/social-media-community-manager-internship-solovo-1827964",
-   "posted_at": "2026-11-25 17:52:51 GMT+0530",
-   "location_raw": "Remote (work from home)",
-   "role": "Marketing & Growth",
-   "city": "Remote"
   },
   {
    "id": "unstop:1827821",
@@ -2908,18 +3520,6 @@
    "city": "Mumbai"
   },
   {
-   "id": "unstop:1823184",
-   "title": "Growth internship",
-   "company": "Jar",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/growth-internship-jar-1823184",
-   "posted_at": "2026-11-25 17:42:48 GMT+0530",
-   "location_raw": "Bangalore",
-   "role": "Marketing & Growth",
-   "city": "Bengaluru"
-  },
-  {
    "id": "unstop:1827972",
    "title": "Business Development Associate",
    "company": "Collegehai",
@@ -2944,18 +3544,6 @@
    "city": "Bengaluru"
   },
   {
-   "id": "unstop:1823181",
-   "title": "Customer Support Internship",
-   "company": "Jar",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/customer-support-internship-jar-1823181",
-   "posted_at": "2026-11-25 17:30:36 GMT+0530",
-   "location_raw": "Bangalore",
-   "role": "Customer Support & Success",
-   "city": "Bengaluru"
-  },
-  {
    "id": "unstop:1828043",
    "title": "Recruitment & Talent Acquisition",
    "company": "Star Sea Management Pvt Ltd",
@@ -2968,30 +3556,6 @@
    "city": "Mumbai"
   },
   {
-   "id": "unstop:1823822",
-   "title": "Business Development Internship",
-   "company": "Heizen",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/business-development-internship-heizen-1823822",
-   "posted_at": "2026-11-25 17:24:57 GMT+0530",
-   "location_raw": "Remote (work from home)",
-   "role": "Sales & Business Development",
-   "city": "Remote"
-  },
-  {
-   "id": "unstop:1823819",
-   "title": "Software Development Engineer Internship",
-   "company": "Heizen",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/software-development-engineer-internship-heizen-1823819",
-   "posted_at": "2026-11-25 17:21:13 GMT+0530",
-   "location_raw": "Remote (work from home)",
-   "role": "Software Engineering",
-   "city": "Remote"
-  },
-  {
    "id": "unstop:1828062",
    "title": "Human Resource Internship",
    "company": "Aeromedia",
@@ -3002,30 +3566,6 @@
    "location_raw": "Remote (work from home)",
    "role": "HR & Recruiting",
    "city": "Remote"
-  },
-  {
-   "id": "unstop:1828064",
-   "title": "People Technology Internship",
-   "company": "Cornerstone OnDemand, Inc.",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/people-technology-internship-cornerstone-ondemand-inc-1828064",
-   "posted_at": "2026-11-25 17:16:08 GMT+0530",
-   "location_raw": "Pune",
-   "role": "HR & Recruiting",
-   "city": "Pune"
-  },
-  {
-   "id": "unstop:1828059",
-   "title": "IT Internship",
-   "company": "Thermo Fisher",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/it-internship-thermo-fisher-1828059",
-   "posted_at": "2026-11-25 17:09:30 GMT+0530",
-   "location_raw": "Bangalore",
-   "role": "Software Engineering",
-   "city": "Bengaluru"
   },
   {
    "id": "unstop:1827795",
@@ -3112,18 +3652,6 @@
    "city": "Delhi NCR"
   },
   {
-   "id": "unstop:1823789",
-   "title": "Podcast & Research Internship",
-   "company": "Comprint Tech Solutions Pvt Ltd",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/podcast-research-internship-comprint-tech-solutions-pvt-ltd-1823789",
-   "posted_at": "2026-11-25 15:42:39 GMT+0530",
-   "location_raw": "Mumbai",
-   "role": "Content & Writing",
-   "city": "Mumbai"
-  },
-  {
    "id": "unstop:1827811",
    "title": "Inside Sales Executive",
    "company": "Space Office Systems I Pvt Ltd",
@@ -3136,18 +3664,6 @@
    "city": "Mumbai"
   },
   {
-   "id": "unstop:1825174",
-   "title": "Bachelor's Hardware Engineering Internship",
-   "company": "Honeywell Technologies",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/bachelors-hardware-engineering-internship-honeywell-technologies-1825174",
-   "posted_at": "2026-11-25 15:30:16 GMT+0530",
-   "location_raw": "Hyderabad",
-   "role": "Core Engineering (Mech/Civil/Electrical)",
-   "city": "Hyderabad"
-  },
-  {
    "id": "unstop:1822094",
    "title": "Business Strategy & Growth Internship",
    "company": "Testorbit",
@@ -3158,18 +3674,6 @@
    "location_raw": "Remote (work from home)",
    "role": "Consulting & Strategy",
    "city": "Remote"
-  },
-  {
-   "id": "unstop:1825173",
-   "title": "Mechanical Engineering Internship",
-   "company": "Augeas Technologies",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/mechanical-engineering-internship-augeas-technologies-1825173",
-   "posted_at": "2026-11-25 15:19:12 GMT+0530",
-   "location_raw": "Hyderabad",
-   "role": "Core Engineering (Mech/Civil/Electrical)",
-   "city": "Hyderabad"
   },
   {
    "id": "unstop:1827806",
@@ -3194,42 +3698,6 @@
    "location_raw": "Bangalore",
    "role": "Sales & Business Development",
    "city": "Bengaluru"
-  },
-  {
-   "id": "unstop:1825178",
-   "title": "R&D Engineering Internship",
-   "company": "Valeo",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/rd-engineering-internship-valeo-1825178",
-   "posted_at": "2026-11-25 14:59:16 GMT+0530",
-   "location_raw": "Chennai",
-   "role": "Core Engineering (Mech/Civil/Electrical)",
-   "city": "Chennai"
-  },
-  {
-   "id": "unstop:1825180",
-   "title": "AI Engineering Internship",
-   "company": "Trexo Global Pvt. Ltd.",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/ai-engineering-internship-trexo-global-pvt-ltd-1825180",
-   "posted_at": "2026-11-25 14:57:22 GMT+0530",
-   "location_raw": "Noida",
-   "role": "AI / Machine Learning",
-   "city": "Delhi NCR"
-  },
-  {
-   "id": "unstop:1825247",
-   "title": "Technical Internship",
-   "company": "Lummus Technology",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/technical-internship-lummus-technology-1825247",
-   "posted_at": "2026-11-25 14:53:09 GMT+0530",
-   "location_raw": "Gurgaon",
-   "role": "Software Engineering",
-   "city": "Delhi NCR"
   },
   {
    "id": "unstop:1827767",
@@ -3601,6 +4069,18 @@
    "posted_at": "2026-11-24 23:50:27 GMT+0530",
    "location_raw": "",
    "role": "HR & Recruiting",
+   "city": "Remote"
+  },
+  {
+   "id": "unstop:1826907",
+   "title": "Business Development Internship",
+   "company": "Solvrex Private Limited",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/business-development-internship-solvrex-private-limited-1826907",
+   "posted_at": "2026-11-24 23:46:57 GMT+0530",
+   "location_raw": "Remote (work from home)",
+   "role": "Sales & Business Development",
    "city": "Remote"
   },
   {
@@ -4588,18 +5068,6 @@
    "city": "Remote"
   },
   {
-   "id": "unstop:1825423",
-   "title": "Founder's Office Internship",
-   "company": "Fuel Flux Technology",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/founders-office-internship-fuel-flux-technology-1825423",
-   "posted_at": "2026-11-24 09:37:57 GMT+0530",
-   "location_raw": "Delhi, Vadodara",
-   "role": "AI / Machine Learning",
-   "city": "Delhi NCR"
-  },
-  {
    "id": "unstop:1825540",
    "title": "Robotics & Humanoid AI Research Associate",
    "company": "World Trade Factory",
@@ -4610,6 +5078,18 @@
    "location_raw": "Remote (work from home)",
    "role": "AI / Machine Learning",
    "city": "Remote"
+  },
+  {
+   "id": "unstop:1825411",
+   "title": "Frontend UI Developer Internship",
+   "company": "Koimilo",
+   "type": "Internship",
+   "source": "Unstop",
+   "url": "https://unstop.com/internships/frontend-ui-developer-internship-koimilo-1825411",
+   "posted_at": "2026-11-24 00:26:26 GMT+0530",
+   "location_raw": "Ajmer, Chhuikhadan",
+   "role": "Software Engineering",
+   "city": "Other India"
   },
   {
    "id": "unstop:1825409",
@@ -4634,18 +5114,6 @@
    "location_raw": "Chennai",
    "role": "Customer Support & Success",
    "city": "Chennai"
-  },
-  {
-   "id": "unstop:1825371",
-   "title": "System Software Internship",
-   "company": "FasciCore",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/system-software-internship-fascicore-1825371",
-   "posted_at": "2026-11-24 00:05:04 GMT+0530",
-   "location_raw": "Remote (work from home)",
-   "role": "Software Engineering",
-   "city": "Remote"
   },
   {
    "id": "unstop:1825286",
@@ -4852,18 +5320,6 @@
    "city": "Delhi NCR"
   },
   {
-   "id": "unstop:1822893",
-   "title": "Procurement / Purchase Management Internship",
-   "company": "Busilink Associates Pvt Ltd",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/procurement-purchase-management-internship-busilink-associates-pvt-ltd-1822893",
-   "posted_at": "2026-11-23 18:36:09 GMT+0530",
-   "location_raw": "Remote (work from home)",
-   "role": "Operations & Supply Chain",
-   "city": "Remote"
-  },
-  {
    "id": "unstop:1824772",
    "title": "Business Development Internship",
    "company": "markocaptain",
@@ -4970,18 +5426,6 @@
    "location_raw": "Indore",
    "role": "Sales & Business Development",
    "city": "Indore"
-  },
-  {
-   "id": "unstop:1822038",
-   "title": "Marketing Executive",
-   "company": "Sunce Renewables Private Limited",
-   "type": "Job",
-   "source": "Unstop",
-   "url": "https://unstop.com/jobs/marketing-executive-sunce-renewables-private-limited-1822038",
-   "posted_at": "2026-11-23 17:30:46 GMT+0530",
-   "location_raw": "Noida",
-   "role": "Sales & Business Development",
-   "city": "Delhi NCR"
   },
   {
    "id": "unstop:1824732",
@@ -5560,18 +6004,6 @@
    "city": "Remote"
   },
   {
-   "id": "unstop:1822671",
-   "title": "International Sales Internship",
-   "company": "Primex Overseas",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/international-sales-internship-primex-overseas-1822671",
-   "posted_at": "2026-11-22 09:46:00 GMT+0530",
-   "location_raw": "Remote (work from home)",
-   "role": "Sales & Business Development",
-   "city": "Remote"
-  },
-  {
    "id": "unstop:1822665",
    "title": "Sales Internship",
    "company": "ByteBix Technologies",
@@ -5752,18 +6184,6 @@
    "city": "Remote"
   },
   {
-   "id": "unstop:1822355",
-   "title": "Business Development Associate",
-   "company": "ElvoraGo Tech Solutions",
-   "type": "Job",
-   "source": "Unstop",
-   "url": "https://unstop.com/jobs/business-development-associate-elvorago-tech-solutions-1822355",
-   "posted_at": "2026-11-21 22:54:19 GMT+0530",
-   "location_raw": "Remote (work from home)",
-   "role": "Sales & Business Development",
-   "city": "Remote"
-  },
-  {
    "id": "unstop:1822316",
    "title": "Digital Marketing Internship",
    "company": "Velociteq Bizserve",
@@ -5786,18 +6206,6 @@
    "location_raw": "Remote (work from home)",
    "role": "Data Science & Analytics",
    "city": "Remote"
-  },
-  {
-   "id": "unstop:1822281",
-   "title": "Software, Support & Growth Associate",
-   "company": "Iraa Softech",
-   "type": "Job",
-   "source": "Unstop",
-   "url": "https://unstop.com/jobs/software-support-growth-associate-iraa-softech-1822281",
-   "posted_at": "2026-11-21 20:08:02 GMT+0530",
-   "location_raw": "Pune",
-   "role": "Software Engineering",
-   "city": "Pune"
   },
   {
    "id": "unstop:1822115",
@@ -5834,18 +6242,6 @@
    "location_raw": "Remote (work from home)",
    "role": "Sales & Business Development",
    "city": "Remote"
-  },
-  {
-   "id": "unstop:1822175",
-   "title": "Field Operation Executive - School Programme",
-   "company": "Akshaya Chaitanya - HKM Charitable Foundation",
-   "type": "Job",
-   "source": "Unstop",
-   "url": "https://unstop.com/jobs/field-operation-executive-school-programme-akshaya-chaitanya-hkm-charitable-foundation-1822175",
-   "posted_at": "2026-11-21 18:08:03 GMT+0530",
-   "location_raw": "Byculla",
-   "role": "Operations & Supply Chain",
-   "city": "Mumbai"
   },
   {
    "id": "unstop:1822157",
@@ -5906,18 +6302,6 @@
    "location_raw": "Addanki, Ammapettai, Anekal",
    "role": "Marketing & Growth",
    "city": "Other India"
-  },
-  {
-   "id": "unstop:1822099",
-   "title": "Telecalling Associate",
-   "company": "MyUniversityAbroad",
-   "type": "Job",
-   "source": "Unstop",
-   "url": "https://unstop.com/jobs/telecalling-associate-myuniversityabroad-1822099",
-   "posted_at": "2026-11-21 16:25:47 GMT+0530",
-   "location_raw": "Chandigarh",
-   "role": "Sales & Business Development",
-   "city": "Chandigarh"
   },
   {
    "id": "unstop:1822101",
@@ -6002,18 +6386,6 @@
    "location_raw": "Bangalore",
    "role": "Sales & Business Development",
    "city": "Bengaluru"
-  },
-  {
-   "id": "unstop:1821953",
-   "title": "International Voice Process Associate",
-   "company": "VR HR Solutions",
-   "type": "Job",
-   "source": "Unstop",
-   "url": "https://unstop.com/jobs/international-voice-process-associate-vr-hr-solutions-1821953",
-   "posted_at": "2026-11-21 15:19:04 GMT+0530",
-   "location_raw": "Chennai",
-   "role": "Customer Support & Success",
-   "city": "Chennai"
   },
   {
    "id": "unstop:1821120",
@@ -6136,18 +6508,6 @@
    "city": "Delhi NCR"
   },
   {
-   "id": "unstop:1819056",
-   "title": "Facility Manager",
-   "company": "Green India E-waste & Recycling OPC Pvt Ltd",
-   "type": "Job",
-   "source": "Unstop",
-   "url": "https://unstop.com/jobs/facility-manager-green-india-e-waste-recycling-opc-pvt-ltd-1819056",
-   "posted_at": "2026-11-21 14:11:19 GMT+0530",
-   "location_raw": "Navi Mumbai, Thane",
-   "role": "Operations & Supply Chain",
-   "city": "Mumbai"
-  },
-  {
    "id": "unstop:1822027",
    "title": "HR Internship",
    "company": "Nextin Logistics Private Limited",
@@ -6169,18 +6529,6 @@
    "posted_at": "2026-11-21 13:04:35 GMT+0530",
    "location_raw": "Remote (work from home)",
    "role": "Software Engineering",
-   "city": "Remote"
-  },
-  {
-   "id": "unstop:1821133",
-   "title": "Growth & Partnerships Internship",
-   "company": "Preconsultify",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/founding-intern-growth-partnerships-preconsultify-1821133",
-   "posted_at": "2026-11-21 12:58:07 GMT+0530",
-   "location_raw": "Remote (work from home)",
-   "role": "Consulting & Strategy",
    "city": "Remote"
   },
   {
@@ -6652,18 +7000,6 @@
    "city": "Mumbai"
   },
   {
-   "id": "unstop:1821042",
-   "title": "Field Marketing Executive",
-   "company": "ThinkOra Global Services Pvt. Ltd.",
-   "type": "Job",
-   "source": "Unstop",
-   "url": "https://unstop.com/jobs/field-marketing-executive-thinkora-global-services-pvt-ltd-1821042",
-   "posted_at": "2026-11-20 17:14:04 GMT+0530",
-   "location_raw": "Hyderabad",
-   "role": "Sales & Business Development",
-   "city": "Hyderabad"
-  },
-  {
    "id": "unstop:1820864",
    "title": "Field Sales Executive",
    "company": "Kohler",
@@ -6772,30 +7108,6 @@
    "city": "Delhi NCR"
   },
   {
-   "id": "unstop:1820752",
-   "title": "Direct Sales Executive",
-   "company": "Visiontek Engineers Services Pvt. Ltd.",
-   "type": "Job",
-   "source": "Unstop",
-   "url": "https://unstop.com/jobs/direct-sales-executive-visiontek-engineers-services-pvt-ltd-1820752",
-   "posted_at": "2026-11-20 15:48:23 GMT+0530",
-   "location_raw": "West Delhi",
-   "role": "Sales & Business Development",
-   "city": "Delhi NCR"
-  },
-  {
-   "id": "unstop:1818893",
-   "title": "Brand Expansion Executive",
-   "company": "Assiduus Global Inc.",
-   "type": "Job",
-   "source": "Unstop",
-   "url": "https://unstop.com/jobs/brand-expansion-executive-assiduus-global-inc-1818893",
-   "posted_at": "2026-11-20 15:41:39 GMT+0530",
-   "location_raw": "Bangalore",
-   "role": "Sales & Business Development",
-   "city": "Bengaluru"
-  },
-  {
    "id": "unstop:1820749",
    "title": "Telecaller Sales Executive",
    "company": "Lokansh Wealth Pvt Ltd",
@@ -6806,18 +7118,6 @@
    "location_raw": "Delhi",
    "role": "Sales & Business Development",
    "city": "Delhi NCR"
-  },
-  {
-   "id": "unstop:1820742",
-   "title": "Field Associate",
-   "company": "V5 Global Services Private Limited",
-   "type": "Job",
-   "source": "Unstop",
-   "url": "https://unstop.com/jobs/field-associate-v5-global-services-private-limited-1820742",
-   "posted_at": "2026-11-20 15:05:44 GMT+0530",
-   "location_raw": "Bhubaneswar",
-   "role": "Operations & Supply Chain",
-   "city": "Bhubaneswar"
   },
   {
    "id": "unstop:1820744",
@@ -6878,18 +7178,6 @@
    "location_raw": "Hyderabad",
    "role": "Sales & Business Development",
    "city": "Hyderabad"
-  },
-  {
-   "id": "unstop:1820706",
-   "title": "Content Creation / Writer",
-   "company": "HelloFi Recommerce",
-   "type": "Job",
-   "source": "Unstop",
-   "url": "https://unstop.com/jobs/content-creation-writer-hellofi-recommerce-1820706",
-   "posted_at": "2026-11-20 12:36:47 GMT+0530",
-   "location_raw": "Bangalore",
-   "role": "Content & Writing",
-   "city": "Bengaluru"
   },
   {
    "id": "unstop:1820699",
@@ -6964,18 +7252,6 @@
    "city": "Remote"
   },
   {
-   "id": "unstop:1820421",
-   "title": "Customer Support Associate",
-   "company": "Praxis Services Pvt. Ltd.",
-   "type": "Job",
-   "source": "Unstop",
-   "url": "https://unstop.com/jobs/customer-support-associate-praxis-services-pvt-ltd-1820421",
-   "posted_at": "2026-11-20 10:55:32 GMT+0530",
-   "location_raw": "Gurgaon",
-   "role": "Customer Support & Success",
-   "city": "Delhi NCR"
-  },
-  {
    "id": "unstop:1820232",
    "title": "Founder’s Office Internship - Strategy & Operations",
    "company": "Cent Care",
@@ -7012,18 +7288,6 @@
    "city": "Remote"
   },
   {
-   "id": "unstop:1820234",
-   "title": "International Sales Executive",
-   "company": "The Network Communication",
-   "type": "Job",
-   "source": "Unstop",
-   "url": "https://unstop.com/jobs/international-sales-executive-the-network-communication-1820234",
-   "posted_at": "2026-11-20 10:05:07 GMT+0530",
-   "location_raw": "Dombivli",
-   "role": "Sales & Business Development",
-   "city": "Mumbai"
-  },
-  {
    "id": "unstop:1820025",
    "title": "Inside Sales Executive Internship",
    "company": "Prasoft IT Services",
@@ -7045,18 +7309,6 @@
    "posted_at": "2026-11-20 09:56:24 GMT+0530",
    "location_raw": "Remote (work from home)",
    "role": "Sales & Business Development",
-   "city": "Remote"
-  },
-  {
-   "id": "unstop:1820196",
-   "title": "Digital Marketing & Growth Intern",
-   "company": "Oshie Labs",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/digital-marketing-growth-intern-oshie-labs-1820196",
-   "posted_at": "2026-11-20 09:47:12 GMT+0530",
-   "location_raw": "Remote (work from home)",
-   "role": "Marketing & Growth",
    "city": "Remote"
   },
   {
@@ -7348,18 +7600,6 @@
    "city": "Bengaluru"
   },
   {
-   "id": "unstop:1819722",
-   "title": "Business Development Executive (BDE)",
-   "company": "SRJ Solutions",
-   "type": "Job",
-   "source": "Unstop",
-   "url": "https://unstop.com/jobs/business-development-executive-bde-srj-solutions-1819722",
-   "posted_at": "2026-11-19 18:34:38 GMT+0530",
-   "location_raw": "Indore",
-   "role": "Sales & Business Development",
-   "city": "Indore"
-  },
-  {
    "id": "unstop:1818984",
    "title": "Full Stack Developer Internship",
    "company": "Webmobril Technologies",
@@ -7574,18 +7814,6 @@
    "location_raw": "Surat",
    "role": "Sales & Business Development",
    "city": "Surat"
-  },
-  {
-   "id": "unstop:1818938",
-   "title": "Quality Auditor",
-   "company": "Omnex India Pvt Ltd",
-   "type": "Job",
-   "source": "Unstop",
-   "url": "https://unstop.com/jobs/quality-auditor-omnex-india-pvt-ltd-1818938",
-   "posted_at": "2026-11-19 17:21:22 GMT+0530",
-   "location_raw": "Thiruvallur",
-   "role": "Core Engineering (Mech/Civil/Electrical)",
-   "city": "Other India"
   },
   {
    "id": "unstop:1819641",
@@ -7996,30 +8224,6 @@
    "city": "Delhi NCR"
   },
   {
-   "id": "unstop:1818297",
-   "title": "Talent Acquisition Internship",
-   "company": "AanantaTech Stravira LLP",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/talent-acquisition-intern-aanantatech-stravira-llp-1818297",
-   "posted_at": "2026-11-18 22:39:00 GMT+0530",
-   "location_raw": "Remote (work from home)",
-   "role": "HR & Recruiting",
-   "city": "Remote"
-  },
-  {
-   "id": "unstop:1817903",
-   "title": "Business Development Executive (BDE)",
-   "company": "Maxpreci Machines Pvt Ltd. Banglore",
-   "type": "Job",
-   "source": "Unstop",
-   "url": "https://unstop.com/jobs/business-development-executive-bde-maxpreci-machines-pvt-ltd-banglore-1817903",
-   "posted_at": "2026-11-18 20:31:49 GMT+0530",
-   "location_raw": "Amanganj, Bada Barabil, Badkulla, Baisi, Bihpuriagaon, Khowai, Mussoorie",
-   "role": "Sales & Business Development",
-   "city": "Other India"
-  },
-  {
    "id": "unstop:1817951",
    "title": "Bench Sales Recruiter",
    "company": "Recroots IT Solutions",
@@ -8114,6 +8318,18 @@
    "location_raw": "Chennai",
    "role": "Sales & Business Development",
    "city": "Chennai"
+  },
+  {
+   "id": "unstop:1817759",
+   "title": "Operations Executive",
+   "company": "myUDAAN",
+   "type": "Job",
+   "source": "Unstop",
+   "url": "https://unstop.com/jobs/operations-executive-myudaan-1817759",
+   "posted_at": "2026-11-18 18:15:42 GMT+0530",
+   "location_raw": "Andheri, Ghatkopar, Mumbai, Powai",
+   "role": "Operations & Supply Chain",
+   "city": "Mumbai"
   },
   {
    "id": "unstop:1817761",
@@ -8632,18 +8848,6 @@
    "city": "Remote"
   },
   {
-   "id": "unstop:1816747",
-   "title": "Brand Presenter & Content Creator Internship",
-   "company": "SkyViews Aerial Drone Studio",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/brand-presenter-content-creator-skyviews-aerial-drone-studio-1816747",
-   "posted_at": "2026-11-17 23:17:18 GMT+0530",
-   "location_raw": "Bangalore",
-   "role": "Design (UI/UX/Graphic)",
-   "city": "Bengaluru"
-  },
-  {
    "id": "unstop:1816712",
    "title": "Growth / Lead Generation Internship",
    "company": "Opterai",
@@ -8726,18 +8930,6 @@
    "location_raw": "Gurgaon",
    "role": "Marketing & Growth",
    "city": "Delhi NCR"
-  },
-  {
-   "id": "unstop:1815938",
-   "title": "Video Editor",
-   "company": "Mpeoples Business Solutions Pvt Ltd",
-   "type": "Job",
-   "source": "Unstop",
-   "url": "https://unstop.com/jobs/video-editor-mpeoples-business-solutions-pvt-ltd-1815938",
-   "posted_at": "2026-11-17 19:23:31 GMT+0530",
-   "location_raw": "Salem",
-   "role": "Content & Writing",
-   "city": "Other India"
   },
   {
    "id": "unstop:1816021",
@@ -8978,18 +9170,6 @@
    "location_raw": "Hyderabad",
    "role": "Customer Support & Success",
    "city": "Hyderabad"
-  },
-  {
-   "id": "unstop:1815885",
-   "title": "Architect",
-   "company": "Sketch Plus Associates LLP",
-   "type": "Job",
-   "source": "Unstop",
-   "url": "https://unstop.com/jobs/architect-sketch-plus-associates-llp-1815885",
-   "posted_at": "2026-11-17 15:48:53 GMT+0530",
-   "location_raw": "Vashi",
-   "role": "Core Engineering (Mech/Civil/Electrical)",
-   "city": "Mumbai"
   },
   {
    "id": "unstop:1815899",
@@ -9472,6 +9652,18 @@
    "city": "Remote"
   },
   {
+   "id": "unstop:1813363",
+   "title": "Digital Marketing Executive",
+   "company": "Ahom Technologies Pvt Ltd",
+   "type": "Job",
+   "source": "Unstop",
+   "url": "https://unstop.com/jobs/digital-marketing-executive-ahom-technologies-pvt-ltd-1813363",
+   "posted_at": "2026-11-16 23:14:04 GMT+0530",
+   "location_raw": "Gurgaon",
+   "role": "Marketing & Growth",
+   "city": "Delhi NCR"
+  },
+  {
    "id": "unstop:1813976",
    "title": "HR Internship",
    "company": "GenRec.AI",
@@ -9604,18 +9796,6 @@
    "city": "Remote"
   },
   {
-   "id": "unstop:1813449",
-   "title": "Zoho Sales & Business Development Executive",
-   "company": "Wooplix Technologies Pvt. Ltd.",
-   "type": "Job",
-   "source": "Unstop",
-   "url": "https://unstop.com/jobs/zoho-sales-business-development-executive-wooplix-technologies-pvt-ltd-1813449",
-   "posted_at": "2026-11-16 17:52:48 GMT+0530",
-   "location_raw": "Amritsar",
-   "role": "Sales & Business Development",
-   "city": "Other India"
-  },
-  {
    "id": "unstop:1813142",
    "title": "AI Trainer Internship",
    "company": "SKILL3X",
@@ -9626,30 +9806,6 @@
    "location_raw": "Remote (work from home)",
    "role": "AI / Machine Learning",
    "city": "Remote"
-  },
-  {
-   "id": "unstop:1812994",
-   "title": "Digital Officer",
-   "company": "Cogent E Services Limited",
-   "type": "Job",
-   "source": "Unstop",
-   "url": "https://unstop.com/jobs/digital-officer-cogent-e-services-limited-1812994",
-   "posted_at": "2026-11-16 16:52:22 GMT+0530",
-   "location_raw": "Anekal",
-   "role": "Operations & Supply Chain",
-   "city": "Other India"
-  },
-  {
-   "id": "unstop:1811485",
-   "title": "Management Internship",
-   "company": "Inner Table Strategic Advisory",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/management-internship-inner-table-strategic-advisory-1811485",
-   "posted_at": "2026-11-16 16:45:50 GMT+0530",
-   "location_raw": "New Delhi",
-   "role": "Consulting & Strategy",
-   "city": "Delhi NCR"
   },
   {
    "id": "unstop:1813458",
@@ -9676,6 +9832,18 @@
    "city": "Delhi NCR"
   },
   {
+   "id": "unstop:1813094",
+   "title": "Business Development Executive (BDE)",
+   "company": "Zell Education",
+   "type": "Job",
+   "source": "Unstop",
+   "url": "https://unstop.com/jobs/business-development-executive-bde-zell-education-1813094",
+   "posted_at": "2026-11-16 14:02:50 GMT+0530",
+   "location_raw": "Mumbai",
+   "role": "Sales & Business Development",
+   "city": "Mumbai"
+  },
+  {
    "id": "unstop:1813098",
    "title": "Social Media Internship",
    "company": "Market Creators",
@@ -9686,18 +9854,6 @@
    "location_raw": "Agra, Noida",
    "role": "Marketing & Growth",
    "city": "Other India"
-  },
-  {
-   "id": "unstop:1813093",
-   "title": "Business Development Associate",
-   "company": "Airkrit India Pvt. Ltd.",
-   "type": "Job",
-   "source": "Unstop",
-   "url": "https://unstop.com/jobs/business-development-associate-airkrit-india-pvt-ltd-1813093",
-   "posted_at": "2026-11-16 13:56:53 GMT+0530",
-   "location_raw": "Bangalore",
-   "role": "Sales & Business Development",
-   "city": "Bengaluru"
   },
   {
    "id": "unstop:1813053",
@@ -9746,6 +9902,18 @@
    "location_raw": "Remote (work from home)",
    "role": "Marketing & Growth",
    "city": "Remote"
+  },
+  {
+   "id": "unstop:1812995",
+   "title": "Business Development Executive",
+   "company": "General Diagnostics International Private Limited",
+   "type": "Job",
+   "source": "Unstop",
+   "url": "https://unstop.com/jobs/business-development-executive-general-diagnostics-international-private-limited-1812995",
+   "posted_at": "2026-11-16 12:57:46 GMT+0530",
+   "location_raw": "Noida",
+   "role": "Sales & Business Development",
+   "city": "Delhi NCR"
   },
   {
    "id": "unstop:1812992",
@@ -9808,6 +9976,18 @@
    "city": "Bengaluru"
   },
   {
+   "id": "unstop:1812753",
+   "title": "Education Counsellor - Bangalore",
+   "company": "The Visa Depot",
+   "type": "Job",
+   "source": "Unstop",
+   "url": "https://unstop.com/jobs/education-counsellor-bangalore-the-visa-depot-1812753",
+   "posted_at": "2026-11-16 10:47:21 GMT+0530",
+   "location_raw": "Bangalore",
+   "role": "Sales & Business Development",
+   "city": "Bengaluru"
+  },
+  {
    "id": "unstop:1812715",
    "title": "Business Development & Digital Marketing Internship",
    "company": "Makemybot",
@@ -9844,30 +10024,6 @@
    "city": "Delhi NCR"
   },
   {
-   "id": "unstop:1812382",
-   "title": "Accounts Executive",
-   "company": "Dazzle Exhibitions and Events",
-   "type": "Job",
-   "source": "Unstop",
-   "url": "https://unstop.com/jobs/accounts-executive-dazzle-exhibitions-and-events-1812382",
-   "posted_at": "2026-11-16 00:52:06 GMT+0530",
-   "location_raw": "Ghaziabad",
-   "role": "Finance & Accounting",
-   "city": "Delhi NCR"
-  },
-  {
-   "id": "unstop:1812366",
-   "title": "Marketing & Outreach Internship",
-   "company": "Talented Ritu Insan",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/marketing-outreach-internship-talented-ritu-insan-1812366",
-   "posted_at": "2026-11-16 00:28:58 GMT+0530",
-   "location_raw": "Bhiwani",
-   "role": "Marketing & Growth",
-   "city": "Other India"
-  },
-  {
    "id": "unstop:1812365",
    "title": "Project Manager Internship",
    "company": "InnResearch Market Solution Private Limited",
@@ -9880,150 +10036,6 @@
    "city": "Remote"
   },
   {
-   "id": "unstop:1812324",
-   "title": "College Ambassador Internship",
-   "company": "ConnexSoul Digital Platform Private Limited",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/college-ambassador-internship-connexsoul-digital-platform-private-limited-1812324",
-   "posted_at": "2026-11-15 22:59:53 GMT+0530",
-   "location_raw": "Achalpur, Amod",
-   "role": "Sales & Business Development",
-   "city": "Other India"
-  },
-  {
-   "id": "unstop:1811934",
-   "title": "Bioinformatics Internship",
-   "company": "Xenoibiotech Pvt. Ltd.",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/bioinformatics-internship-xenoibiotech-pvt-ltd-1811934",
-   "posted_at": "2026-11-15 22:55:44 GMT+0530",
-   "location_raw": "Remote (work from home)",
-   "role": "Data Science & Analytics",
-   "city": "Remote"
-  },
-  {
-   "id": "unstop:1808606",
-   "title": "Campus Ambassador Internship",
-   "company": "Inari Shines",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/campus-ambassador-internship-inari-shines-1808606",
-   "posted_at": "2026-11-15 18:20:31 GMT+0530",
-   "location_raw": "Remote (work from home)",
-   "role": "Marketing & Growth",
-   "city": "Remote"
-  },
-  {
-   "id": "unstop:1811854",
-   "title": "Investor Ecosystem Creation Executive Internship",
-   "company": "Chakravarthyateet Mythitecture Private Limited",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/investor-ecosystem-creation-executive-internship-chakravarthyateet-mythitecture-private-limited-1811854",
-   "posted_at": "2026-11-15 18:00:15 GMT+0530",
-   "location_raw": "Remote (work from home)",
-   "role": "AI / Machine Learning",
-   "city": "Remote"
-  },
-  {
-   "id": "unstop:1811837",
-   "title": "HR Internship (Recruitment & HR Operations)",
-   "company": "Open MNC",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/hr-internship-recruitment-hr-operations-open-mnc-1811837",
-   "posted_at": "2026-11-15 17:31:32 GMT+0530",
-   "location_raw": "Remote (work from home)",
-   "role": "HR & Recruiting",
-   "city": "Remote"
-  },
-  {
-   "id": "unstop:1811894",
-   "title": "Business Development Manager",
-   "company": "Internpathshala",
-   "type": "Job",
-   "source": "Unstop",
-   "url": "https://unstop.com/jobs/business-development-manager-internpathshala-1811894",
-   "posted_at": "2026-11-15 17:25:14 GMT+0530",
-   "location_raw": "Jaipur",
-   "role": "Sales & Business Development",
-   "city": "Jaipur"
-  },
-  {
-   "id": "unstop:1811307",
-   "title": "Customer Feedback & Travel Operations Internship",
-   "company": "TripDnD",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/customer-feedback-travel-operations-internship-tripdnd-1811307",
-   "posted_at": "2026-11-15 17:12:28 GMT+0530",
-   "location_raw": "Pune",
-   "role": "Customer Support & Success",
-   "city": "Pune"
-  },
-  {
-   "id": "unstop:1811168",
-   "title": "Sales & Marketing Internship – IT & Cloud Services",
-   "company": "Host Graber",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/sales-marketing-internship-it-cloud-services-host-graber-1811168",
-   "posted_at": "2026-11-15 16:31:24 GMT+0530",
-   "location_raw": "Kolkata",
-   "role": "Sales & Business Development",
-   "city": "Kolkata"
-  },
-  {
-   "id": "unstop:1811167",
-   "title": "Digital Marketing & SEO Internship",
-   "company": "Host Graber",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/digital-marketing-seo-internship-hostgraber-1811167",
-   "posted_at": "2026-11-15 16:29:37 GMT+0530",
-   "location_raw": "Kolkata",
-   "role": "Marketing & Growth",
-   "city": "Kolkata"
-  },
-  {
-   "id": "unstop:1811803",
-   "title": "Community Outreach & Marketing Internship",
-   "company": "DevHarbour",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/community-outreach-marketing-internship-devharbour-1811803",
-   "posted_at": "2026-11-15 15:47:36 GMT+0530",
-   "location_raw": "Abrama",
-   "role": "Marketing & Growth",
-   "city": "Other India"
-  },
-  {
-   "id": "unstop:1811669",
-   "title": "Video Editor Internship",
-   "company": "Onyatrips Tech Private Limited",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/video-editor-internship-onyatrips-tech-private-limited-1811669",
-   "posted_at": "2026-11-15 15:39:34 GMT+0530",
-   "location_raw": "Remote (work from home)",
-   "role": "Content & Writing",
-   "city": "Remote"
-  },
-  {
-   "id": "unstop:1811489",
-   "title": "Business Development Executive",
-   "company": "Narayana Group of Institutions",
-   "type": "Job",
-   "source": "Unstop",
-   "url": "https://unstop.com/jobs/business-development-executive-narayana-group-of-institutions-1811489",
-   "posted_at": "2026-11-15 15:30:11 GMT+0530",
-   "location_raw": "Faridabad",
-   "role": "Sales & Business Development",
-   "city": "Delhi NCR"
-  },
-  {
    "id": "unstop:1811350",
    "title": "UI/UX Designer Internship",
    "company": "CloseKart Private Limited",
@@ -10031,18 +10043,6 @@
    "source": "Unstop",
    "url": "https://unstop.com/internships/uiux-designer-internship-closekart-private-limited-1811350",
    "posted_at": "2026-11-15 14:24:30 GMT+0530",
-   "location_raw": "Remote (work from home)",
-   "role": "Design (UI/UX/Graphic)",
-   "city": "Remote"
-  },
-  {
-   "id": "unstop:1811124",
-   "title": "Design Internship",
-   "company": "FocusMath",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/design-internship-focusmath-1811124",
-   "posted_at": "2026-11-15 00:48:19 GMT+0530",
    "location_raw": "Remote (work from home)",
    "role": "Design (UI/UX/Graphic)",
    "city": "Remote"
@@ -10120,18 +10120,6 @@
    "city": "Remote"
   },
   {
-   "id": "unstop:1794483",
-   "title": "Business Analyst Internship",
-   "company": "Codeatrix",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/business-analyst-internship-codeatrix-1794483",
-   "posted_at": "2026-11-10 22:29:06 GMT+0530",
-   "location_raw": "Remote (work from home)",
-   "role": "Data Science & Analytics",
-   "city": "Remote"
-  },
-  {
    "id": "unstop:1794485",
    "title": "Full Stack Development Internship",
    "company": "Codeatrix",
@@ -10139,18 +10127,6 @@
    "source": "Unstop",
    "url": "https://unstop.com/internships/full-stack-development-internship-codeatrix-1794485",
    "posted_at": "2026-11-10 22:27:53 GMT+0530",
-   "location_raw": "Remote (work from home)",
-   "role": "Software Engineering",
-   "city": "Remote"
-  },
-  {
-   "id": "unstop:1803889",
-   "title": "Frontend Development Internship",
-   "company": "Codeatrix",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/frontend-development-internship-codeatrix-1803889",
-   "posted_at": "2026-11-10 22:26:14 GMT+0530",
    "location_raw": "Remote (work from home)",
    "role": "Software Engineering",
    "city": "Remote"
@@ -10300,18 +10276,6 @@
    "city": "Remote"
   },
   {
-   "id": "unstop:1786524",
-   "title": "Campus Internship Coordinator",
-   "company": "JoviQ Technologies",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/campus-internship-coordinator-joviq-technologies-1786524",
-   "posted_at": "2026-11-03 15:15:47 GMT+0530",
-   "location_raw": "Remote (work from home)",
-   "role": "Marketing & Growth",
-   "city": "Remote"
-  },
-  {
    "id": "unstop:1790095",
    "title": "Human Resources Internship",
    "company": "Sanyukt Organisation",
@@ -10372,18 +10336,6 @@
    "city": "Remote"
   },
   {
-   "id": "unstop:1784779",
-   "title": "Data Entry Internship",
-   "company": "Abuem Workifying LLP",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/data-entry-internship-abuem-workifying-llp-1784779",
-   "posted_at": "2026-10-30 10:43:55 GMT+0530",
-   "location_raw": "Remote (work from home)",
-   "role": "Operations & Supply Chain",
-   "city": "Remote"
-  },
-  {
    "id": "gh:pubmatic:5466677008",
    "title": "Business Intelligence Associate",
    "company": "PubMatic",
@@ -10396,18 +10348,6 @@
    "city": "Pune"
   },
   {
-   "id": "unstop:1783259",
-   "title": "Developer Advocate Internship: AI Observability",
-   "company": "Moonshot Factory Inc.",
-   "type": "Internship",
-   "source": "Unstop",
-   "url": "https://unstop.com/internships/developer-advocate-internship-ai-observability-moonshot-factory-inc-1783259",
-   "posted_at": "2026-10-29 11:51:21 GMT+0530",
-   "location_raw": "Remote (work from home)",
-   "role": "Software Engineering",
-   "city": "Remote"
-  },
-  {
    "id": "gh:hackerrank:8281055",
    "title": "AI Researcher Intern",
    "company": "HackerRank Careers",
@@ -10418,18 +10358,6 @@
    "location_raw": "Onsite in Bangalore",
    "role": "AI / Machine Learning",
    "city": "Bengaluru"
-  },
-  {
-   "id": "unstop:1782339",
-   "title": "Client Support Executive",
-   "company": "Klocrix Business Solutions",
-   "type": "Job",
-   "source": "Unstop",
-   "url": "https://unstop.com/jobs/client-support-executive-klocrix-business-solutions-1782339",
-   "posted_at": "2026-10-28 23:04:06 GMT+0530",
-   "location_raw": "Mohali",
-   "role": "Customer Support & Success",
-   "city": "Other India"
   },
   {
    "id": "ashby:sarvam:bba82f34-1544-421e-a393-3edd8a5f4cb2",
