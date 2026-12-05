@@ -782,5 +782,49 @@
   },
   "companies": 671,
   "dropped_not_fresher": 24
+ },
+ {
+  "finished_at": "2026-12-05T08:15:58+00:00",
+  "seconds": 124.9,
+  "collected": {
+   "unstop": {
+    "count": 884,
+    "seconds": 63.2
+   },
+   "ats": {
+    "count": 61,
+    "seconds": 12.5
+   }
+  },
+  "dedupe": {
+   "input": 945,
+   "kept": 900,
+   "removed": 45,
+   "by_reason": {
+    "uid": 22,
+    "url": 15,
+    "key": 5,
+    "fuzzy": 3
+   }
+  },
+  "tagging": {
+   "calls": 6,
+   "posts": 103,
+   "input_tokens": 19156,
+   "output_tokens": 4482,
+   "thinking_tokens": 0,
+   "failed_batches": 0,
+   "model": "gemini-3.5-flash-lite",
+   "cost_usd": 0.01695,
+   "cost_per_1000_posts_usd": 0.1646
+  },
+  "published": 876,
+  "published_by_source": {
+   "Unstop": 832,
+   "Greenhouse": 14,
+   "Lever": 30
+  },
+  "companies": 678,
+  "dropped_not_fresher": 24
  }
 ]
