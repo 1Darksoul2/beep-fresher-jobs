@@ -1,44 +1,44 @@
 {
- "finished_at": "2026-12-05T08:15:58+00:00",
- "seconds": 124.9,
+ "finished_at": "2026-12-06T08:13:31+00:00",
+ "seconds": 898.3,
  "collected": {
   "unstop": {
-   "count": 884,
-   "seconds": 63.2
+   "count": 868,
+   "seconds": 58.3
   },
   "ats": {
    "count": 61,
-   "seconds": 12.5
+   "seconds": 13.5
   }
  },
  "dedupe": {
-  "input": 945,
-  "kept": 900,
-  "removed": 45,
+  "input": 929,
+  "kept": 894,
+  "removed": 35,
   "by_reason": {
-   "uid": 22,
+   "uid": 12,
    "url": 15,
    "key": 5,
    "fuzzy": 3
   }
  },
  "tagging": {
-  "calls": 6,
-  "posts": 103,
-  "input_tokens": 19156,
-  "output_tokens": 4482,
+  "calls": 0,
+  "posts": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
   "thinking_tokens": 0,
-  "failed_batches": 0,
+  "failed_batches": 6,
   "model": "gemini-3.5-flash-lite",
-  "cost_usd": 0.01695,
-  "cost_per_1000_posts_usd": 0.1646
+  "cost_usd": 0.0,
+  "cost_per_1000_posts_usd": null
  },
- "published": 876,
+ "published": 870,
  "published_by_source": {
-  "Unstop": 832,
+  "Unstop": 826,
   "Greenhouse": 14,
   "Lever": 30
  },
- "companies": 678,
+ "companies": 674,
  "dropped_not_fresher": 24
 }
