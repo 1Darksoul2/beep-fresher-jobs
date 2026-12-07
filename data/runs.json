@@ -870,5 +870,49 @@
   },
   "companies": 674,
   "dropped_not_fresher": 24
+ },
+ {
+  "finished_at": "2026-12-07T09:09:56+00:00",
+  "seconds": 1467.0,
+  "collected": {
+   "unstop": {
+    "count": 878,
+    "seconds": 75.4
+   },
+   "ats": {
+    "count": 62,
+    "seconds": 14.6
+   }
+  },
+  "dedupe": {
+   "input": 940,
+   "kept": 899,
+   "removed": 41,
+   "by_reason": {
+    "uid": 15,
+    "url": 17,
+    "key": 6,
+    "fuzzy": 3
+   }
+  },
+  "tagging": {
+   "calls": 0,
+   "posts": 0,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "thinking_tokens": 0,
+   "failed_batches": 10,
+   "model": "gemini-3.5-flash-lite",
+   "cost_usd": 0.0,
+   "cost_per_1000_posts_usd": null
+  },
+  "published": 876,
+  "published_by_source": {
+   "Unstop": 833,
+   "Greenhouse": 13,
+   "Lever": 30
+  },
+  "companies": 674,
+  "dropped_not_fresher": 23
  }
 ]
