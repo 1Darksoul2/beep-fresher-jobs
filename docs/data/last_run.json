@@ -1,25 +1,25 @@
 {
- "finished_at": "2026-12-07T09:09:56+00:00",
- "seconds": 1467.0,
+ "finished_at": "2026-12-18T05:49:53+00:00",
+ "seconds": 304.9,
  "collected": {
   "unstop": {
-   "count": 878,
-   "seconds": 75.4
+   "count": 0,
+   "seconds": 16.9
   },
   "ats": {
-   "count": 62,
-   "seconds": 14.6
+   "count": 64,
+   "seconds": 12.4
   }
  },
  "dedupe": {
-  "input": 940,
-  "kept": 899,
-  "removed": 41,
+  "input": 64,
+  "kept": 47,
+  "removed": 17,
   "by_reason": {
-   "uid": 15,
+   "uid": 0,
    "url": 17,
-   "key": 6,
-   "fuzzy": 3
+   "key": 0,
+   "fuzzy": 0
   }
  },
  "tagging": {
@@ -28,17 +28,16 @@
   "input_tokens": 0,
   "output_tokens": 0,
   "thinking_tokens": 0,
-  "failed_batches": 10,
+  "failed_batches": 2,
   "model": "gemini-3.5-flash-lite",
   "cost_usd": 0.0,
   "cost_per_1000_posts_usd": null
  },
- "published": 876,
+ "published": 46,
  "published_by_source": {
-  "Unstop": 833,
   "Greenhouse": 13,
-  "Lever": 30
+  "Lever": 33
  },
- "companies": 674,
- "dropped_not_fresher": 23
+ "companies": 15,
+ "dropped_not_fresher": 1
 }
