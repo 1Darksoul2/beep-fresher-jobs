@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-18T05:49:53+00:00",
- "count": 46,
+ "updated_at": "2026-12-19T05:40:49+00:00",
+ "count": 45,
  "roles": [
   "Software Engineering",
   "Data Science & Analytics",
@@ -45,10 +45,22 @@
   "Multiple"
  ],
  "by_source": {
-  "Greenhouse": 13,
-  "Lever": 33
+  "Lever": 33,
+  "Greenhouse": 12
  },
  "jobs": [
+  {
+   "id": "lever:paytm:e3c540e6-83f6-442e-a8ad-4943d0e49aba",
+   "title": "Intern - Business Growth(Broking) - Paytm Money",
+   "company": "Paytm",
+   "type": "Internship",
+   "source": "Lever",
+   "url": "https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba",
+   "posted_at": "2026-12-18T08:16:39Z",
+   "location_raw": "Mumbai, Maharashtra, Bangalore, Karnataka",
+   "role": null,
+   "city": null
+  },
   {
    "id": "gh:groww:5080412101",
    "title": "Senior Associate - Internal Audit",
@@ -142,18 +154,6 @@
    "url": "https://job-boards.greenhouse.io/sigmoid/jobs/8936067002",
    "posted_at": "2026-12-08T04:25:37-05:00",
    "location_raw": "Bengaluru, Karnataka, India",
-   "role": null,
-   "city": null
-  },
-  {
-   "id": "gh:groww:5048922101",
-   "title": "Surveillance Associate",
-   "company": "Groww",
-   "type": "Job",
-   "source": "Greenhouse",
-   "url": "https://job-boards.eu.greenhouse.io/groww/jobs/5048922101",
-   "posted_at": "2026-12-08T02:25:06-05:00",
-   "location_raw": "Mumbai, India",
    "role": null,
    "city": null
   },
@@ -408,18 +408,6 @@
    "location_raw": "Noida, Uttar Pradesh, Bangalore, Karnataka, Pune, Maharashtra, Chennai, Tamil Nadu, Hyderabad, Telangana, Ahmedabad, Gujarat, Jaipur, Rajasthan, Delhi-NCR, Thane,Maharashtra, Mumbai, Maharashtra, Kolkata, West Bengal, Kavali, Andhra Pradesh, Chittoor, Andhra Pradesh, Surat, Gujarat, Kurnool, Andhra Pradesh",
    "role": "Marketing & Growth",
    "city": "Multiple"
-  },
-  {
-   "id": "lever:hevodata:993a3ed3-3014-432f-b0f4-28d300d58d9a",
-   "title": "Associate Software Development Engineer (SDE) Intern",
-   "company": "Hevodata",
-   "type": "Job",
-   "source": "Lever",
-   "url": "https://jobs.lever.co/hevodata/993a3ed3-3014-432f-b0f4-28d300d58d9a",
-   "posted_at": "2026-09-21T08:05:56Z",
-   "location_raw": "Bangalore, India",
-   "role": "Software Engineering",
-   "city": "Bengaluru"
   },
   {
    "id": "lever:paytm:36f0fe45-a771-4f97-aac1-0a9ca1d73f18",
