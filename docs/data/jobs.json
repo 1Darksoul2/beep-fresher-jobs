@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T05:34:36+00:00",
+ "updated_at": "2026-12-21T06:07:09+00:00",
  "count": 45,
  "roles": [
   "Software Engineering",
@@ -49,6 +49,18 @@
   "Greenhouse": 12
  },
  "jobs": [
+  {
+   "id": "lever:paytm:b5603813-c0a1-443a-8905-580b81b74afc",
+   "title": "Intern - Admin team",
+   "company": "Paytm",
+   "type": "Internship",
+   "source": "Lever",
+   "url": "https://jobs.lever.co/paytm/b5603813-c0a1-443a-8905-580b81b74afc",
+   "posted_at": "2026-12-21T05:03:41Z",
+   "location_raw": "Noida, Uttar Pradesh",
+   "role": null,
+   "city": null
+  },
   {
    "id": "lever:paytm:e3c540e6-83f6-442e-a8ad-4943d0e49aba",
    "title": "Intern - Business Growth(Broking) - Paytm Money",
@@ -203,18 +215,6 @@
    "posted_at": "2026-12-02T23:28:34-05:00",
    "location_raw": "Bengaluru-VTP, India",
    "role": "Marketing & Growth",
-   "city": "Bengaluru"
-  },
-  {
-   "id": "lever:meesho:4699e2bb-8067-46dd-8be7-e8f94e5b476c",
-   "title": "Trainee - Recruitment Coordinator",
-   "company": "Meesho",
-   "type": "Job",
-   "source": "Lever",
-   "url": "https://jobs.lever.co/meesho/4699e2bb-8067-46dd-8be7-e8f94e5b476c",
-   "posted_at": "2026-12-02T06:00:36Z",
-   "location_raw": "Bangalore, Karnataka",
-   "role": "HR & Recruiting",
    "city": "Bengaluru"
   },
   {

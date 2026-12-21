@@ -1,23 +1,23 @@
 {
- "finished_at": "2026-12-20T05:34:36+00:00",
- "seconds": 301.5,
+ "finished_at": "2026-12-21T06:07:09+00:00",
+ "seconds": 323.3,
  "collected": {
   "unstop": {
    "count": 0,
-   "seconds": 16.4
+   "seconds": 15.9
   },
   "ats": {
-   "count": 62,
-   "seconds": 9.6
+   "count": 61,
+   "seconds": 32.1
   }
  },
  "dedupe": {
-  "input": 62,
+  "input": 61,
   "kept": 46,
-  "removed": 16,
+  "removed": 15,
   "by_reason": {
    "uid": 0,
-   "url": 16,
+   "url": 15,
    "key": 0,
    "fuzzy": 0
   }
@@ -38,6 +38,6 @@
   "Lever": 33,
   "Greenhouse": 12
  },
- "companies": 15,
+ "companies": 14,
  "dropped_not_fresher": 1
 }
