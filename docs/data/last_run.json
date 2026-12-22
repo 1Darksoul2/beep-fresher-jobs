@@ -1,23 +1,23 @@
 {
- "finished_at": "2026-12-21T06:07:09+00:00",
- "seconds": 323.3,
+ "finished_at": "2026-12-22T07:00:44+00:00",
+ "seconds": 303.2,
  "collected": {
   "unstop": {
    "count": 0,
-   "seconds": 15.9
+   "seconds": 15.8
   },
   "ats": {
-   "count": 61,
-   "seconds": 32.1
+   "count": 59,
+   "seconds": 11.5
   }
  },
  "dedupe": {
-  "input": 61,
-  "kept": 46,
-  "removed": 15,
+  "input": 59,
+  "kept": 43,
+  "removed": 16,
   "by_reason": {
    "uid": 0,
-   "url": 15,
+   "url": 16,
    "key": 0,
    "fuzzy": 0
   }
@@ -33,11 +33,11 @@
   "cost_usd": 0.0,
   "cost_per_1000_posts_usd": null
  },
- "published": 45,
+ "published": 42,
  "published_by_source": {
-  "Lever": 33,
-  "Greenhouse": 12
+  "Lever": 31,
+  "Greenhouse": 11
  },
- "companies": 14,
+ "companies": 13,
  "dropped_not_fresher": 1
 }

@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-21T06:07:09+00:00",
- "count": 45,
+ "updated_at": "2026-12-22T07:00:44+00:00",
+ "count": 42,
  "roles": [
   "Software Engineering",
   "Data Science & Analytics",
@@ -45,22 +45,10 @@
   "Multiple"
  ],
  "by_source": {
-  "Lever": 33,
-  "Greenhouse": 12
+  "Lever": 31,
+  "Greenhouse": 11
  },
  "jobs": [
-  {
-   "id": "lever:paytm:b5603813-c0a1-443a-8905-580b81b74afc",
-   "title": "Intern - Admin team",
-   "company": "Paytm",
-   "type": "Internship",
-   "source": "Lever",
-   "url": "https://jobs.lever.co/paytm/b5603813-c0a1-443a-8905-580b81b74afc",
-   "posted_at": "2026-12-21T05:03:41Z",
-   "location_raw": "Noida, Uttar Pradesh",
-   "role": null,
-   "city": null
-  },
   {
    "id": "lever:paytm:e3c540e6-83f6-442e-a8ad-4943d0e49aba",
    "title": "Intern - Business Growth(Broking) - Paytm Money",
@@ -146,18 +134,6 @@
    "city": null
   },
   {
-   "id": "lever:paytm:c8082bf7-3201-492a-ac9e-dee0d1af7ed7",
-   "title": "Product Design Intern - Growth & Communication",
-   "company": "Paytm",
-   "type": "Internship",
-   "source": "Lever",
-   "url": "https://jobs.lever.co/paytm/c8082bf7-3201-492a-ac9e-dee0d1af7ed7",
-   "posted_at": "2026-12-09T06:29:32Z",
-   "location_raw": "Noida, Uttar Pradesh",
-   "role": null,
-   "city": null
-  },
-  {
    "id": "gh:sigmoid:8936067002",
    "title": "DataOps Engineer I",
    "company": "Sigmoid",
@@ -180,18 +156,6 @@
    "location_raw": "Noida, Uttar Pradesh",
    "role": null,
    "city": null
-  },
-  {
-   "id": "gh:elastic:8435432",
-   "title": "Associate, Marketing Operations",
-   "company": "Elastic",
-   "type": "Job",
-   "source": "Greenhouse",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8435432&gh_jid=8435432",
-   "posted_at": "2026-12-04T02:30:07-05:00",
-   "location_raw": "Bangalore, India",
-   "role": "Marketing & Growth",
-   "city": "Bengaluru"
   },
   {
    "id": "lever:paytm:c6d3b167-4763-4710-921c-3c6c197742f8",
