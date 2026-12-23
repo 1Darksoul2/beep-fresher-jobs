@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T07:00:44+00:00",
+ "updated_at": "2026-12-23T06:29:04+00:00",
  "count": 42,
  "roles": [
   "Software Engineering",
@@ -170,18 +170,6 @@
    "city": "Bengaluru"
   },
   {
-   "id": "gh:groww:5056757101",
-   "title": "Associate - Influencer Marketing",
-   "company": "Groww",
-   "type": "Job",
-   "source": "Greenhouse",
-   "url": "https://job-boards.eu.greenhouse.io/groww/jobs/5056757101",
-   "posted_at": "2026-12-02T23:28:34-05:00",
-   "location_raw": "Bengaluru-VTP, India",
-   "role": "Marketing & Growth",
-   "city": "Bengaluru"
-  },
-  {
    "id": "gh:zscaler:5263575007",
    "title": "Customer Support Associate I",
    "company": "Zscaler",
@@ -204,6 +192,18 @@
    "location_raw": "Gurugram, Haryana",
    "role": null,
    "city": null
+  },
+  {
+   "id": "gh:razorpaysoftwareprivatelimited:4759115005",
+   "title": "Analyst, Financial Operations",
+   "company": "Razorpay Software Private Limited",
+   "type": "Job",
+   "source": "Greenhouse",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759115005",
+   "posted_at": "2026-12-01T00:28:39-05:00",
+   "location_raw": "Bengaluru",
+   "role": "Finance & Accounting",
+   "city": "Bengaluru"
   },
   {
    "id": "lever:zeta:331526ff-cb2d-4b93-a812-ff37ebb7edc2",
