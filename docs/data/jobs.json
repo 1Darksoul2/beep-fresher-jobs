@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-23T06:29:04+00:00",
- "count": 42,
+ "updated_at": "2026-12-24T06:38:31+00:00",
+ "count": 43,
  "roles": [
   "Software Engineering",
   "Data Science & Analytics",
@@ -46,7 +46,7 @@
  ],
  "by_source": {
   "Lever": 31,
-  "Greenhouse": 11
+  "Greenhouse": 12
  },
  "jobs": [
   {
@@ -94,6 +94,18 @@
    "url": "https://job-boards.eu.greenhouse.io/groww/jobs/5079986101",
    "posted_at": "2026-12-16T05:40:18-05:00",
    "location_raw": "Bengaluru, India",
+   "role": null,
+   "city": null
+  },
+  {
+   "id": "gh:razorpaysoftwareprivatelimited:4764692005",
+   "title": "Analyst, Risk Management",
+   "company": "Razorpay Software Private Limited",
+   "type": "Job",
+   "source": "Greenhouse",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764692005",
+   "posted_at": "2026-12-15T22:45:16-05:00",
+   "location_raw": "Bengaluru",
    "role": null,
    "city": null
   },
