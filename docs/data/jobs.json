@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-24T06:38:31+00:00",
- "count": 43,
+ "updated_at": "2026-12-25T06:49:05+00:00",
+ "count": 42,
  "roles": [
   "Software Engineering",
   "Data Science & Analytics",
@@ -46,7 +46,7 @@
  ],
  "by_source": {
   "Lever": 31,
-  "Greenhouse": 12
+  "Greenhouse": 11
  },
  "jobs": [
   {
@@ -444,18 +444,6 @@
    "location_raw": "Noida, Uttar Pradesh",
    "role": "Customer Support & Success",
    "city": "Delhi NCR"
-  },
-  {
-   "id": "gh:sigmoid:8713069002",
-   "title": "Industrial Trainee - Finance & Accounting",
-   "company": "Sigmoid",
-   "type": "Job",
-   "source": "Greenhouse",
-   "url": "https://job-boards.greenhouse.io/sigmoid/jobs/8713069002",
-   "posted_at": "2026-08-14T06:52:35-04:00",
-   "location_raw": "Bengaluru, Karnataka, India",
-   "role": "Finance & Accounting",
-   "city": "Bengaluru"
   },
   {
    "id": "lever:paytm:715e52dd-0a51-4ff7-be68-855112e56b99",

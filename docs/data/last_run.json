@@ -1,19 +1,19 @@
 {
- "finished_at": "2026-12-24T06:38:31+00:00",
- "seconds": 310.4,
+ "finished_at": "2026-12-25T06:49:05+00:00",
+ "seconds": 305.0,
  "collected": {
   "unstop": {
    "count": 0,
-   "seconds": 16.2
+   "seconds": 16.4
   },
   "ats": {
-   "count": 62,
-   "seconds": 18.7
+   "count": 61,
+   "seconds": 12.9
   }
  },
  "dedupe": {
-  "input": 62,
-  "kept": 44,
+  "input": 61,
+  "kept": 43,
   "removed": 18,
   "by_reason": {
    "uid": 0,
@@ -33,10 +33,10 @@
   "cost_usd": 0.0,
   "cost_per_1000_posts_usd": null
  },
- "published": 43,
+ "published": 42,
  "published_by_source": {
   "Lever": 31,
-  "Greenhouse": 12
+  "Greenhouse": 11
  },
  "companies": 14,
  "dropped_not_fresher": 1
