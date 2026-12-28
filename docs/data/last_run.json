@@ -1,24 +1,24 @@
 {
- "finished_at": "2026-12-27T06:23:00+00:00",
- "seconds": 316.4,
+ "finished_at": "2026-12-28T07:17:23+00:00",
+ "seconds": 312.5,
  "collected": {
   "unstop": {
    "count": 0,
-   "seconds": 15.9
+   "seconds": 15.8
   },
   "ats": {
-   "count": 61,
-   "seconds": 25.1
+   "count": 62,
+   "seconds": 21.3
   }
  },
  "dedupe": {
-  "input": 61,
+  "input": 62,
   "kept": 43,
-  "removed": 18,
+  "removed": 19,
   "by_reason": {
    "uid": 0,
    "url": 18,
-   "key": 0,
+   "key": 1,
    "fuzzy": 0
   }
  },
@@ -35,9 +35,9 @@
  },
  "published": 42,
  "published_by_source": {
-  "Lever": 31,
-  "Greenhouse": 11
+  "Greenhouse": 10,
+  "Lever": 32
  },
- "companies": 14,
+ "companies": 15,
  "dropped_not_fresher": 1
 }
