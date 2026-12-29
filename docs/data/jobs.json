@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-28T07:17:23+00:00",
- "count": 42,
+ "updated_at": "2026-12-29T07:37:42+00:00",
+ "count": 44,
  "roles": [
   "Software Engineering",
   "Data Science & Analytics",
@@ -45,31 +45,32 @@
   "Multiple"
  ],
  "by_source": {
-  "Greenhouse": 10,
-  "Lever": 32
+  "Greenhouse": 12,
+  "Ashby": 1,
+  "Lever": 31
  },
  "jobs": [
   {
-   "id": "gh:razorpaysoftwareprivatelimited:4764211005",
-   "title": "Analyst, Financial Operations",
+   "id": "gh:razorpaysoftwareprivatelimited:4766159005",
+   "title": "Business Analyst",
    "company": "Razorpay Software Private Limited",
    "type": "Job",
    "source": "Greenhouse",
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764211005",
-   "posted_at": "2026-12-28T01:37:10-05:00",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4766159005",
+   "posted_at": "2026-12-29T01:08:52-05:00",
    "location_raw": "Bengaluru",
    "role": null,
    "city": null
   },
   {
-   "id": "lever:mindtickle:6a259094-d468-4a1c-8102-f62dba03adfb",
-   "title": "Software Development Engineer -Intern",
-   "company": "Mindtickle",
-   "type": "Job",
-   "source": "Lever",
-   "url": "https://jobs.lever.co/mindtickle/6a259094-d468-4a1c-8102-f62dba03adfb",
-   "posted_at": "2026-12-20T08:26:54Z",
-   "location_raw": "Pune, Maharashtra",
+   "id": "ashby:sarvam:9b015b98-4dc8-4e28-9ea8-15152157a87e",
+   "title": "Customer Experience Intern",
+   "company": "Sarvam",
+   "type": "Internship",
+   "source": "Ashby",
+   "url": "https://jobs.ashbyhq.com/sarvam/9b015b98-4dc8-4e28-9ea8-15152157a87e",
+   "posted_at": "2026-12-28T09:39:42.811+00:00",
+   "location_raw": "Bengaluru",
    "role": null,
    "city": null
   },
@@ -170,6 +171,18 @@
    "city": null
   },
   {
+   "id": "gh:razorpaysoftwareprivatelimited:4759101005",
+   "title": "Associate, Performance Marketing",
+   "company": "Razorpay Software Private Limited",
+   "type": "Job",
+   "source": "Greenhouse",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759101005",
+   "posted_at": "2026-12-07T07:44:33-05:00",
+   "location_raw": "Bengaluru",
+   "role": null,
+   "city": null
+  },
+  {
    "id": "lever:paytm:21b116ee-3e3b-4abe-a104-31f2a456ca4d",
    "title": "Service Operation - Associate",
    "company": "Paytm",
@@ -216,6 +229,18 @@
    "location_raw": "Gurugram, Haryana",
    "role": null,
    "city": null
+  },
+  {
+   "id": "gh:razorpaysoftwareprivatelimited:4759115005",
+   "title": "Analyst, Financial Operations",
+   "company": "Razorpay Software Private Limited",
+   "type": "Job",
+   "source": "Greenhouse",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759115005",
+   "posted_at": "2026-12-01T00:28:39-05:00",
+   "location_raw": "Bengaluru",
+   "role": "Finance & Accounting",
+   "city": "Bengaluru"
   },
   {
    "id": "lever:zeta:331526ff-cb2d-4b93-a812-ff37ebb7edc2",
