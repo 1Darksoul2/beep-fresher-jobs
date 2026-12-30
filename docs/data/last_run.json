@@ -1,24 +1,24 @@
 {
- "finished_at": "2026-12-29T07:37:42+00:00",
- "seconds": 312.7,
+ "finished_at": "2026-12-30T07:03:56+00:00",
+ "seconds": 309.1,
  "collected": {
   "unstop": {
    "count": 0,
-   "seconds": 15.7
+   "seconds": 16.7
   },
   "ats": {
-   "count": 64,
-   "seconds": 21.8
+   "count": 59,
+   "seconds": 16.5
   }
  },
  "dedupe": {
-  "input": 64,
-  "kept": 45,
-  "removed": 19,
+  "input": 59,
+  "kept": 41,
+  "removed": 18,
   "by_reason": {
    "uid": 0,
    "url": 18,
-   "key": 1,
+   "key": 0,
    "fuzzy": 0
   }
  },
@@ -33,12 +33,12 @@
   "cost_usd": 0.0,
   "cost_per_1000_posts_usd": null
  },
- "published": 44,
+ "published": 40,
  "published_by_source": {
-  "Greenhouse": 12,
+  "Greenhouse": 11,
   "Ashby": 1,
-  "Lever": 31
+  "Lever": 28
  },
- "companies": 15,
+ "companies": 14,
  "dropped_not_fresher": 1
 }

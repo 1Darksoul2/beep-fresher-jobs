@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-29T07:37:42+00:00",
- "count": 44,
+ "updated_at": "2026-12-30T07:03:56+00:00",
+ "count": 40,
  "roles": [
   "Software Engineering",
   "Data Science & Analytics",
@@ -45,9 +45,9 @@
   "Multiple"
  ],
  "by_source": {
-  "Greenhouse": 12,
+  "Greenhouse": 11,
   "Ashby": 1,
-  "Lever": 31
+  "Lever": 28
  },
  "jobs": [
   {
@@ -123,30 +123,6 @@
    "city": null
   },
   {
-   "id": "lever:cred:3872db15-6c0d-4711-ad76-85bf935ded1f",
-   "title": "business analyst – business finance, strategy, and ir",
-   "company": "Cred",
-   "type": "Job",
-   "source": "Lever",
-   "url": "https://jobs.lever.co/cred/3872db15-6c0d-4711-ad76-85bf935ded1f",
-   "posted_at": "2026-12-11T09:51:03Z",
-   "location_raw": "bengaluru",
-   "role": null,
-   "city": null
-  },
-  {
-   "id": "lever:cred:3a967a7c-333b-439f-b5e5-5773489bcf20",
-   "title": "associate legal counsel",
-   "company": "Cred",
-   "type": "Job",
-   "source": "Lever",
-   "url": "https://jobs.lever.co/cred/3a967a7c-333b-439f-b5e5-5773489bcf20",
-   "posted_at": "2026-12-10T09:21:48Z",
-   "location_raw": "bengaluru",
-   "role": null,
-   "city": null
-  },
-  {
    "id": "lever:paytm:f860267a-efbe-4b99-917c-68131e65b562",
    "title": "Business Analyst | Bangalore | Paytm Money",
    "company": "Paytm",
@@ -179,18 +155,6 @@
    "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759101005",
    "posted_at": "2026-12-07T07:44:33-05:00",
    "location_raw": "Bengaluru",
-   "role": null,
-   "city": null
-  },
-  {
-   "id": "lever:paytm:21b116ee-3e3b-4abe-a104-31f2a456ca4d",
-   "title": "Service Operation - Associate",
-   "company": "Paytm",
-   "type": "Job",
-   "source": "Lever",
-   "url": "https://jobs.lever.co/paytm/21b116ee-3e3b-4abe-a104-31f2a456ca4d",
-   "posted_at": "2026-12-04T06:05:04Z",
-   "location_raw": "Noida, Uttar Pradesh",
    "role": null,
    "city": null
   },
@@ -229,18 +193,6 @@
    "location_raw": "Gurugram, Haryana",
    "role": null,
    "city": null
-  },
-  {
-   "id": "gh:razorpaysoftwareprivatelimited:4759115005",
-   "title": "Analyst, Financial Operations",
-   "company": "Razorpay Software Private Limited",
-   "type": "Job",
-   "source": "Greenhouse",
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4759115005",
-   "posted_at": "2026-12-01T00:28:39-05:00",
-   "location_raw": "Bengaluru",
-   "role": "Finance & Accounting",
-   "city": "Bengaluru"
   },
   {
    "id": "lever:zeta:331526ff-cb2d-4b93-a812-ff37ebb7edc2",
