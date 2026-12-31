@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-30T07:03:56+00:00",
- "count": 40,
+ "updated_at": "2026-12-31T07:08:24+00:00",
+ "count": 39,
  "roles": [
   "Software Engineering",
   "Data Science & Analytics",
@@ -45,20 +45,20 @@
   "Multiple"
  ],
  "by_source": {
-  "Greenhouse": 11,
+  "Lever": 28,
   "Ashby": 1,
-  "Lever": 28
+  "Greenhouse": 10
  },
  "jobs": [
   {
-   "id": "gh:razorpaysoftwareprivatelimited:4766159005",
-   "title": "Business Analyst",
-   "company": "Razorpay Software Private Limited",
+   "id": "lever:paytm:6fc868eb-1069-4f68-adba-b02be122cf90",
+   "title": "Product Operation - Associate",
+   "company": "Paytm",
    "type": "Job",
-   "source": "Greenhouse",
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4766159005",
-   "posted_at": "2026-12-29T01:08:52-05:00",
-   "location_raw": "Bengaluru",
+   "source": "Lever",
+   "url": "https://jobs.lever.co/paytm/6fc868eb-1069-4f68-adba-b02be122cf90",
+   "posted_at": "2026-12-31T06:48:42Z",
+   "location_raw": "Noida, Uttar Pradesh",
    "role": null,
    "city": null
   },
@@ -253,18 +253,6 @@
    "location_raw": "Hyderabad/Bangalore",
    "role": "Customer Support & Success",
    "city": "Hyderabad"
-  },
-  {
-   "id": "lever:hevodata:4eccaf98-ba19-42ea-b040-e0976d4dadfe",
-   "title": "Associate SDE",
-   "company": "Hevodata",
-   "type": "Job",
-   "source": "Lever",
-   "url": "https://jobs.lever.co/hevodata/4eccaf98-ba19-42ea-b040-e0976d4dadfe",
-   "posted_at": "2026-11-18T08:50:48Z",
-   "location_raw": "Bangalore, India",
-   "role": "Software Engineering",
-   "city": "Bengaluru"
   },
   {
    "id": "lever:nium:6e01244b-2866-434e-b034-c21811b79e66",
